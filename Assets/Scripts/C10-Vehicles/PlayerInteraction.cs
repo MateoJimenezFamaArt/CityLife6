@@ -22,7 +22,7 @@ public class PlayerInteraction : MonoBehaviour
             VehicleController vehicle = hitCollider.GetComponent<VehicleController>();
             if (vehicle != null)
             {
-                vehicle.EnterVehicle(gameObject);
+                //vehicle.EnterVehicle(gameObject);
                 return;
             }
             /*
