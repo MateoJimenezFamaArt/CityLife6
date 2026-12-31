@@ -1,0 +1,292 @@
+# Materials for MiamiCity.obj
+
+newmtl Asphalt
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_asphalt.png
+
+newmtl Sidewalk
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_sidewalk.png
+
+newmtl Grass
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_grass.png
+
+newmtl Water
+Ka 0 0 0
+Kd 0.120 0.550 0.660
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl LaneWhite
+Ka 0 0 0
+Kd 0.930 0.930 0.900
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl LaneYellow
+Ka 0 0 0
+Kd 0.950 0.760 0.150
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Concrete
+Ka 0 0 0
+Kd 0.740 0.720 0.680
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Roof
+Ka 0 0 0
+Kd 0.550 0.540 0.520
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Railing
+Ka 0 0 0
+Kd 0.920 0.920 0.920
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Wood
+Ka 0 0 0
+Kd 0.550 0.400 0.260
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl PalmTrunk
+Ka 0 0 0
+Kd 0.520 0.420 0.300
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl PalmLeaf
+Ka 0 0 0
+Kd 0.200 0.520 0.180
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl FountainWater
+Ka 0 0 0
+Kd 0.450 0.800 0.920
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Podium
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_podium.png
+
+newmtl GlassBlue
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_glass_blue.png
+
+newmtl GlassTeal
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_glass_teal.png
+
+newmtl GlassDark
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_glass_dark.png
+
+newmtl GlassWhite
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_glass_white.png
+
+newmtl StuccoWhite
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_stuccowhite.png
+
+newmtl StuccoCream
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_stuccocream.png
+
+newmtl StuccoCoral
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_stuccocoral.png
+
+newmtl StuccoSand
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_stuccosand.png
+
+newmtl StuccoAqua
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_stuccoaqua.png
+
+newmtl DecoPink
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decopink.png
+
+newmtl DecoMint
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decomint.png
+
+newmtl DecoYellow
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decoyellow.png
+
+newmtl DecoBlue
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decoblue.png
+
+newmtl DecoPeach
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decopeach.png
+
+newmtl DecoLavender
+Ka 0 0 0
+Kd 1.000 1.000 1.000
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd tex_decolavender.png
+
+newmtl LampPole
+Ka 0 0 0
+Kd 0.200 0.210 0.230
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl LampGlow
+Ka 0 0 0
+Kd 1.000 0.860 0.620
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl NeonPink
+Ka 0 0 0
+Kd 1.000 0.280 0.660
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl Pad
+Ka 0 0 0
+Kd 0.640 0.640 0.620
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+
+newmtl PlotMarker
+Ka 0 0 0
+Kd 1.000 0.740 0.100
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2

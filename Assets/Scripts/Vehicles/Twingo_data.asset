@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00e095fd8ae293f478bc3c1455e1f655, type: 3}
+  m_Name: Twingo_data
+  m_EditorClassIdentifier: Assembly-CSharp::VehicleData
+  vehicleName: Twingo
+  torqueCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 500
+      value: 15
+      inSlope: 0.08
+      outSlope: 0.08
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1000
+      value: 55
+      inSlope: 0.057499997
+      outSlope: 0.057499997
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 2000
+      value: 90
+      inSlope: 0.0225
+      outSlope: 0.0225
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 3500
+      value: 105
+      inSlope: 0.0016666665
+      outSlope: 0.0016666665
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 5000
+      value: 95
+      inSlope: -0.01
+      outSlope: -0.01
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 6500
+      value: 75
+      inSlope: -0.013333334
+      outSlope: -0.013333334
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  idleRpm: 850
+  redlineRpm: 6500
+  stallRpm: 500
+  lugRpm: 1500
+  engineBrakeTorque: 35
+  engineInertia: 0.15
+  idleGovernorTorque: 40
+  overRevDamageRpm: 7800
+  forwardRatios:
+  - 3.73
+  - 2.05
+  - 1.32
+  - 0.97
+  - 0.76
+  reverseRatio: 3.55
+  finalDrive: 4.21
+  shiftDuration: 0.15
+  maxSpeedToEngageReverse: 2
+  overRevProtection: 0
+  clutchMaxTorque: 250
+  clutchBiteStart: 0.75
+  clutchBiteEnd: 0.25
+  clutchPressSpeed: 8
+  clutchReleaseSpeed: 0.5
+  clutchShiftThreshold: 0.8
+  mass: 950
+  wheelRadius: 0.29
+  drivetrainEfficiency: 0.85
+  dragCoefficient: 0.38
+  rollingResistance: 0.015
+  tyreGrip: 1
+  drivenWheelLoad: 0.6
+  brakeForce: 9000
+  handbrakeForce: 6000
+  rideHeight: 0.5
+  suspensionSag: 0.06
+  suspensionDamping: 0.6
+  wheelbase: 2.35
+  maxSteerAngle: 35
+  highSpeedSteerAngle: 8
+  highSpeedSteerAt: 120
+  steerSpeed: 3
+  lateralGrip: 8
